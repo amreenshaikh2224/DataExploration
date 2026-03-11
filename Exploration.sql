@@ -1,4 +1,9 @@
--- Exploration of data
+-- =====================================================
+-- Corporate Layoffs — Exploratory Data Analysis
+-- Dataset: Global layoffs data 2020–2023
+-- Author: Amreen Shaikh
+-- Prerequisite: Run Data_Cleaning.sql first
+-- =====================================================
 
 Select *
 from layoff_staging2;
