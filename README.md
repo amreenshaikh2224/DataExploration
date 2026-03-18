@@ -6,7 +6,7 @@ an unprecedented wave of corporate layoffs driven by post pandemic
 corrections, rising interest rates, and market contractions. 
 
 This project performs an indepth exploratory analysis on a 
-real-world corporate layoffs dataset to uncover which industries, 
+real world corporate layoffs dataset to uncover which industries, 
 companies, and time periods were most severely impacted
 delivering insights relevant to investors, HR strategists, 
 and workforce planners.
@@ -32,7 +32,7 @@ and workforce planners.
 
 ## Key Findings
 
-### 🏢 Company-Level Impact
+### 🏢 Company Level Impact
 - Identified companies with the **highest absolute layoff counts**
   using aggregated totals — revealing which organisations 
   contributed most to workforce reduction across the period
@@ -42,18 +42,18 @@ and workforce planners.
   that still collapsed entirely — a signal of deeper 
   market structural issues beyond funding
 
-### 🏭 Industry-Level Impact
+### 🏭 Industry Level Impact
 - Aggregated total layoffs by industry to identify the 
-  **hardest-hit sectors**
+  **hardest hit sectors**
 - Enabled sector level benchmarking for analysts tracking 
-  industry-specific workforce trends
+  industry specific workforce trends
 
-### 📅 Time-Series Analysis
+### 📅 Time Series Analysis
 - Determined the **date range** of the dataset to establish 
   analytical boundaries
 - Broke down layoffs **by year** to identify which years 
   saw the sharpest spikes
-- Performed **month-level granularity analysis** using 
+- Performed **month level granularity analysis** using 
   `SUBSTRING(date, 1, 7)` to track how layoffs evolved 
   month over month
 
@@ -69,7 +69,7 @@ and workforce planners.
 - Used `DENSE_RANK()` partitioned by year to rank companies 
   by layoffs within each year
 - Revealed **which companies dominated layoff headlines 
-  year-by-year** — showing whether the same companies 
+  year by year** — showing whether the same companies 
   repeatedly appeared or whether the impact shifted across 
   the ecosystem annually
 
@@ -90,12 +90,12 @@ powerful than simple monthly counts alone.
 -- Rank companies by layoffs within each year
 DENSE_RANK() OVER(PARTITION BY years ORDER BY total_laid_off DESC)
 ```
-Enables year-over-year comparison of which companies 
+Enables year over year comparison of which companies 
 were the biggest contributors — not possible with 
 simple GROUP BY aggregations.
 
 ### CTEs (Common Table Expressions)
-- Used CTEs to break complex multi-step logic into 
+- Used CTEs to break complex multi step logic into 
   readable, maintainable stages
 - Separates aggregation logic from ranking/window logic 
   for cleaner, more debuggable queries
